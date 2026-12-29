@@ -46,7 +46,6 @@ config:
 - `cordis.patch.yml`：向 profile 根插入 `plan-guard` 行。
 - `test/guard.test.mjs`（发布包内）：Node.js 内置测试运行器的规则与生命周期测试。
 - `LICENSE`：MIT 许可。
-- `.gitignore`：本地忽略规则。
 
 ## 安装与停用
 
